@@ -1,0 +1,168 @@
+@font-face {
+    font-family: 'outfit';
+    src: url(./assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: 'young-serif';
+    src: url(./assets/fonts/young-serif/YoungSerif-Regular.ttf);
+}
+
+/* * {
+    box-sizing: border-box;
+} */
+
+body {
+    background-color: hsl(330, 100%, 98%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 40px;
+}
+
+h1, h3 {
+    font-family: 'young-serif', serif;
+}
+
+/* h2 {
+    font-family: 'outfit', sans-serif;
+} */
+
+h1, h2, h3, p, ul {
+    margin: 0;
+}
+
+h2, h3 {
+    color: hsl(332, 51%, 32%);
+}
+main {
+    display: flex;
+    justify-content: center;
+}
+.card {
+    background-color: hsl(0, 0%, 100%);
+    width: 90%;
+    max-width: 500px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+h1 {
+    margin: 10px 0;
+    color: hsl(24, 5%, 18%);
+}
+
+.meal-description {
+    font-size: 12px;
+    font-family: 'outfit', sans-serif;
+    color: hsl(30, 10%, 34%);
+}
+
+.preparationTime {
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 10px;
+    padding: 13px;
+    margin: 18px 0;
+    font-size: 12px;
+    font-family: 'outfit', sans-serif;
+}
+
+/* .preparationTime h2 {
+    font-size: 16px;
+} */
+
+ul {
+    margin-top: 10px;
+    padding-left: 20px;
+    
+}
+ul li {
+    padding-left: 10px;
+    margin-top: 8px;
+    color: hsl(30, 10%, 34%);
+}
+
+.bold {
+    font-weight: 600;
+    color: hsl(24, 5%, 18%);
+}
+
+section h3 {
+    font-size: 1.5rem;
+}
+
+/* .text-color {
+    color: hsl(30, 10%, 34%);
+} */
+
+hr {
+    margin: 20px 0;
+    border: none;
+    height: 1px;
+    background-color: hsla(30, 10%, 34%, 0.5);
+}
+
+li::marker {
+    color: hsl(332, 51%, 32%)
+}
+
+ol {
+    padding-left: 20px;
+}
+
+ol li {
+    padding-left: 10px;
+    font-size: 0.77rem;
+    margin-top: 7px;
+}
+
+ol li::marker {
+    font-weight: bold;
+}
+li {
+    font-family: 'outfit', sans-serif;
+}
+.nutrition-description {
+    font-size: 0.8rem;
+    font-family: 'outfit', sans-serif;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'outfit', sans-serif;
+    font-size: 0.8rem;
+}
+
+td {
+    border-bottom: 1px solid hsla(30, 10%, 34%, 0.5);
+    padding: 10px;
+}
+
+td:nth-child(2) {
+    color: hsl(332, 51%, 32%);
+    font-weight: bold;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+.text-color {
+    color: hsl(30, 10%, 34%);
+}
+
+.text-size {
+    font-size: 0.8rem;
+}
+
+.h3-headings {
+    font-weight: 500;
+    font-size: 1.4rem;
+}
